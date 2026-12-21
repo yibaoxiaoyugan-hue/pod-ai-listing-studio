@@ -1,0 +1,29 @@
+{
+  "floral": {
+    "theme": "虞美人与雏菊花束",
+    "style": "复古植物插画",
+    "colors": ["橘红", "松绿", "金黄", "米白"],
+    "audience": "偏爱野花插画和自然风格的人",
+    "scenes": ["花市漫步", "周末采购", "户外野餐"],
+    "tags": ["Poppy", "Daisy", "Botanical", "Floral"],
+    "names":{"US":"Poppy and Daisy Floral","UK":"Poppy and Daisy Floral","JP":"ポピーとデイジーの花柄","DE":"Mohnblumen und Margeriten"}
+  },
+  "geo": {
+    "theme": "彩虹拱门与太阳",
+    "style": "七十年代几何构成",
+    "colors": ["海军蓝", "橙红", "芥末黄", "湖蓝"],
+    "audience": "喜欢复古平面设计与大胆配色的人",
+    "scenes": ["城市通勤", "美术馆参观", "周末穿搭"],
+    "tags": ["Retro", "Geometric", "Rainbow", "Sun"],
+    "names":{"US":"Retro Geometric Rainbow","UK":"Retro Geometric Rainbow","JP":"レトロな虹の幾何学柄","DE":"Geometrischer Retro-Regenbogen"}
+  },
+  "cat": {
+    "theme": "黑猫、红日与星光",
+    "style": "趣味复古版画",
+    "colors": ["墨黑", "朱红", "金黄", "珊瑚粉"],
+    "audience": "猫咪爱好者与喜欢俏皮插画的人",
+    "scenes": ["咖啡馆小聚", "日常出行", "朋友赠礼"],
+    "tags": ["Black Cat", "Playful", "Stars", "Sun"],
+    "names":{"US":"Playful Black Cat","UK":"Playful Black Cat","JP":"遊び心のある黒猫","DE":"Verspielte schwarze Katze"}
+  }
+}
